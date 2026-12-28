@@ -1,0 +1,123 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = { };
+	objectVersion = 56;
+	objects = {
+		01BBA2B6A4124B7CADE2EF86 /* XxApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0079F1769273F60CF9BC9412 /* XxApp.swift */; };
+		43473D878C22DADF8C56D23A /* Core.swift in Sources */ = {isa = PBXBuildFile; fileRef = F957CE2DD29ACED269E14EA8 /* Core.swift */; };
+		FDC809458C74EAF437D9EC95 /* Filters.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0055134C838D56AF6C5B483 /* Filters.swift */; };
+		F824E107D60EFB2E378E613B /* EditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2BCC553B9729A0FE6DB0D8 /* EditorView.swift */; };
+		27CBB9D9CDFF503C2DDD8569 /* Pages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79506A04B8C76830699C9388 /* Pages.swift */; };
+		D2F5194FE84B22D9A53E0650 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C09D35DD9231DE3C6ECBDE36 /* Assets.xcassets */; };
+		0079F1769273F60CF9BC9412 /* XxApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XxApp.swift; sourceTree = "<group>"; };
+		F957CE2DD29ACED269E14EA8 /* Core.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core.swift; sourceTree = "<group>"; };
+		D0055134C838D56AF6C5B483 /* Filters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Filters.swift; sourceTree = "<group>"; };
+		1B2BCC553B9729A0FE6DB0D8 /* EditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorView.swift; sourceTree = "<group>"; };
+		79506A04B8C76830699C9388 /* Pages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pages.swift; sourceTree = "<group>"; };
+		C09D35DD9231DE3C6ECBDE36 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		0B8FE8C58B23D2288819C897 /* X-x.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "X-x.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		4E42F7DD43ECBFE104DE5861 /* X-x */ = {
+			isa = PBXGroup;
+			children = (0079F1769273F60CF9BC9412, F957CE2DD29ACED269E14EA8, D0055134C838D56AF6C5B483, 1B2BCC553B9729A0FE6DB0D8, 79506A04B8C76830699C9388, C09D35DD9231DE3C6ECBDE36);
+			path = "X-x";
+			sourceTree = "<group>";
+		};
+		235EC52392B77977539CF78B /* Products */ = {
+			isa = PBXGroup;
+			children = (0B8FE8C58B23D2288819C897);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B351BB9B0AF6E4FC67874967 = {
+			isa = PBXGroup;
+			children = (4E42F7DD43ECBFE104DE5861, 235EC52392B77977539CF78B);
+			sourceTree = "<group>";
+		};
+		42AEFBAE01D2DFD981F7DA7D /* X-x */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DD5B959833E219C36151D647;
+			buildPhases = (25D902C24283AB8CFBAC54DF, DCF3E36EE8115282AAD46485, 9B207167E5381C47682C6B4F);
+			buildRules = ();
+			dependencies = ();
+			name = "X-x";
+			productName = "X-x";
+			productReference = 0B8FE8C58B23D2288819C897;
+			productType = "com.apple.product-type.application";
+		};
+		4DC844ABCCFC0D132D087C1C /* Project object */ = {
+			isa = PBXProject;
+			attributes = { BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; TargetAttributes = { 42AEFBAE01D2DFD981F7DA7D = { CreatedOnToolsVersion = 16.0; }; }; };
+			buildConfigurationList = 2CA666E9AB7FD185F98B8152;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (en, "zh-Hans", Base);
+			mainGroup = B351BB9B0AF6E4FC67874967;
+			productRefGroup = 235EC52392B77977539CF78B;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (42AEFBAE01D2DFD981F7DA7D);
+		};
+		25D902C24283AB8CFBAC54DF /* Sources */ = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (01BBA2B6A4124B7CADE2EF86, 43473D878C22DADF8C56D23A, FDC809458C74EAF437D9EC95, F824E107D60EFB2E378E613B, 27CBB9D9CDFF503C2DDD8569); runOnlyForDeploymentPostprocessing = 0; };
+		DCF3E36EE8115282AAD46485 /* Frameworks */ = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		9B207167E5381C47682C6B4F /* Resources */ = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (D2F5194FE84B22D9A53E0650); runOnlyForDeploymentPostprocessing = 0; };
+		638A1DC68E43C0A57EEF0228 /* Debug */ = { isa = XCBuildConfiguration; buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; }; name = Debug; };
+		2B645610CD3D8D67581A2E9D /* Release */ = { isa = XCBuildConfiguration; buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; }; name = Release; };
+		B1DA4861A4EDF5615EC39F07 /* Debug */ = { isa = XCBuildConfiguration; buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "X-x";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "把修好的照片保存到相册";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "导入照片进行修图";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aix.x-x;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			}; name = Debug; };
+		7FFC4D510260A8544E5550E6 /* Release */ = { isa = XCBuildConfiguration; buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "X-x";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "把修好的照片保存到相册";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "导入照片进行修图";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aix.x-x;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			}; name = Release; };
+		2CA666E9AB7FD185F98B8152 = { isa = XCConfigurationList; buildConfigurations = (638A1DC68E43C0A57EEF0228, 2B645610CD3D8D67581A2E9D); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		DD5B959833E219C36151D647 = { isa = XCConfigurationList; buildConfigurations = (B1DA4861A4EDF5615EC39F07, 7FFC4D510260A8544E5550E6); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = 4DC844ABCCFC0D132D087C1C /* Project object */;
+}

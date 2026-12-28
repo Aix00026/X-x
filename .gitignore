@@ -1,0 +1,6 @@
+# 图标 PNG 由 workflow 从 icon-1024.png.b64 生成，不入库
+X-x/Assets.xcassets/AppIcon.appiconset/icon-*.png
+build/
+Payload/
+*.ipa
+*.ipa.sha256
