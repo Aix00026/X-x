@@ -31,3 +31,4 @@ Bundle ID：com.aix.x-x
 
 构建说明：SDKROOT=iphoneos，GitHub Actions 未签名编译。
 重新触发构建：排队未分到机器。
+再次重新触发构建。
