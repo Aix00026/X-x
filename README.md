@@ -28,3 +28,5 @@
 ## 构建
 GitHub Actions（.github/workflows/build-unsigned.yml）出未签名 IPA，签名后安装。
 Bundle ID：com.aix.x-x
+
+构建说明：SDKROOT=iphoneos，GitHub Actions 未签名编译。
