@@ -62,8 +62,8 @@
 		25D902C24283AB8CFBAC54DF /* Sources */ = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (01BBA2B6A4124B7CADE2EF86, 43473D878C22DADF8C56D23A, FDC809458C74EAF437D9EC95, F824E107D60EFB2E378E613B, 27CBB9D9CDFF503C2DDD8569); runOnlyForDeploymentPostprocessing = 0; };
 		DCF3E36EE8115282AAD46485 /* Frameworks */ = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 		9B207167E5381C47682C6B4F /* Resources */ = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (D2F5194FE84B22D9A53E0650); runOnlyForDeploymentPostprocessing = 0; };
-		638A1DC68E43C0A57EEF0228 /* Debug */ = { isa = XCBuildConfiguration; buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; }; name = Debug; };
-		2B645610CD3D8D67581A2E9D /* Release */ = { isa = XCBuildConfiguration; buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; }; name = Release; };
+		638A1DC68E43C0A57EEF0228 /* Debug */ = { isa = XCBuildConfiguration; buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_VERSION = 5.0; }; name = Debug; };
+		2B645610CD3D8D67581A2E9D /* Release */ = { isa = XCBuildConfiguration; buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_VERSION = 5.0; }; name = Release; };
 		B1DA4861A4EDF5615EC39F07 /* Debug */ = { isa = XCBuildConfiguration; buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
@@ -79,6 +79,8 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -105,6 +107,8 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
