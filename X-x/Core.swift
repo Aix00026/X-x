@@ -16,7 +16,7 @@ enum Notify {
     static func requestIfNeeded() {
         let center = UNUserNotificationCenter.current()
         center.getNotificationSettings { s in
-            if s.status == .notDetermined {
+            if s.authorizationStatus == .notDetermined {
                 center.requestAuthorization(options: [.alert, .sound, .badge]) { _, _ in }
             }
         }
