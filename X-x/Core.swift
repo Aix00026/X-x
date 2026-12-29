@@ -124,11 +124,7 @@ final class AppState: ObservableObject {
 // MARK: - 液态玻璃（iOS 26 系统材质，低版本毛玻璃兜底）
 struct GlassCard: ViewModifier {
     func body(content: Content) -> some View {
-        if #available(iOS 26.0, *) {
-            content.glassEffect(.regular, in: RoundedRectangle(cornerRadius: 18))
-        } else {
-            content.background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 18))
-        }
+        content.background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 18))
     }
 }
 extension View {
