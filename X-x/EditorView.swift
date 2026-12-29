@@ -306,7 +306,8 @@ struct EditorView: View {
     private var cropPanel: some View {
         VStack(spacing: 14) {
             HStack(spacing: 12) {
-                ForEach([("原图", 0.0), ("1:1", 1.0), ("4:3", 4.0/3), ("3:4", 3.0/4), ("16:9", 16.0/9), ("9:16", 9.0/16)], id: \.0) { name, ratio in
+                ForEach(Array([("原图", 0.0), ("1:1", 1.0), ("4:3", 4.0/3), ("3:4", 3.0/4), ("16:9", 16.0/9), ("9:16", 9.0/16)].enumerated()), id: \.offset) { _, pair in
+                    let name = pair.0; let ratio = pair.1
                     Button(name) { Haptics.tap(); if ratio > 0 { crop(ratio: ratio) } }
                         .buttonStyle(.bordered)
                 }

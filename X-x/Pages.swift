@@ -202,7 +202,7 @@ struct MaterialsView: View {
         NavigationStack {
             List {
                 Section("贴纸（点一下加到修图页）") {
-                    ForEach(stickerPacks, id: \.0) { pack in
+                    ForEach(Array(stickerPacks.enumerated()), id: \.offset) { _, pack in
                         VStack(alignment: .leading, spacing: 8) {
                             Text(pack.0).font(.subheadline).bold()
                             HStack {
@@ -218,7 +218,7 @@ struct MaterialsView: View {
                     }
                 }
                 Section("背景") {
-                    ForEach(backgrounds, id: \.0) { bg in
+                    ForEach(Array(backgrounds.enumerated()), id: \.offset) { _, bg in
                         HStack {
                             RoundedRectangle(cornerRadius: 8)
                                 .fill(LinearGradient(colors: bg.1, startPoint: .topLeading, endPoint: .bottomTrailing))
