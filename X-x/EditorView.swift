@@ -131,8 +131,8 @@ struct EditorView: View {
                             .shadow(radius: 2)
                             .position(x: rect.minX + item.x * rect.width, y: rect.minY + item.y * rect.height)
                             .gesture(DragGesture().onChanged { v in
-                                item.x = min(max((v.location.x - rect.minX) / rect.width, 0), 1)
-                                item.y = min(max((v.location.y - rect.minY) / rect.height, 0), 1)
+                                $item.x.wrappedValue = min(max((v.location.x - rect.minX) / rect.width, 0), 1)
+                                $item.y.wrappedValue = min(max((v.location.y - rect.minY) / rect.height, 0), 1)
                             }.onEnded { _ in Haptics.selection() })
                             .onLongPressGesture { Haptics.medium(); overlays.removeAll { $0.id == item.id } }
                     }
